@@ -2,7 +2,7 @@
     "domain": "is-local.org",
     "subdomain": "henry-john-moss",
     "owner": {
-        "repo": "https://github.com/stevehmoss/open-domains",
+        "repo": "https://github.com/stevehmoss/henry-john-moss",
         "email": "stevehmoss@proton.me"
     },
     "record": {
@@ -13,7 +13,7 @@
     "domain": "is-local.org",
     "subdomain": "henry-john-moss",
     "owner": {
-        "repo": "https://github.com/stevehmoss/open-domains",
+        "repo": "https://github.com/stevehmoss/henry-john-moss",
         "email": "stevehmoss@proton.me"
     },
     "record": {
